@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Green">#0BDD0E</color>
+    <color name="red">#C50632</color>
+    <color name="xanhduong">#4782DB</color>
+    <color name="vang">#FFEB3B</color>
+    <color name="danguoi">#FF9D9D</color>
+</resources>

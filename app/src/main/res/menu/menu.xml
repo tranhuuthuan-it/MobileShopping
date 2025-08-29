@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/LG"
+        android:title="LG" />
+    <item
+        android:id="@+id/Aqua"
+        android:title="AQua" />
+    <item
+        android:id="@+id/PanaSonic"
+        android:title="Panasonic" />
+    <item
+        android:id="@+id/DaiKin"
+        android:title="DaiKin" />
+</menu>

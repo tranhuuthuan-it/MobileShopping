@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Xoa">
+
+    <TextView
+        android:id="@+id/txtTieude04"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/lable11"
+        android:textSize="20dp"
+        android:textAlignment="center"
+        android:background="@color/xanhduong"
+        android:textColor="@color/white"
+        android:padding="3dp"
+        android:textAllCaps="true"/>
+    <!--Edit text to enter course name-->
+
+    <Button
+        android:id="@+id/idBtnListCourse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:text="Danh sách"
+        android:textAllCaps="false" />
+
+    <Button
+        android:id="@+id/idBtnDeleteCourse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Xóa" />
+
+    <ListView
+        android:id="@+id/listCourse2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+
+    </ListView>
+</LinearLayout>

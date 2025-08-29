@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="lable01">Sản Phẩm Tiêu Biểu</string>
+    <string name="lable02">Thông Tin Sản Phẩm</string>
+    <string name="lable03">Chi Tiết Sản Phẩm</string>
+    <string name="lable04">Thoát Ứng Dụng</string>
+    <string name="lable05">Chi Tiết Sản Phẩm</string>
+    <string name="label06">Tên Sản Phẩm</string>
+    <string name="label07">Đóng</string>
+    <string name="label08">Mô Tả</string>
+    <string name="label09">Thêm sản phẩm</string>
+    <string name="label10">Xem danh sách</string>
+    <string name="lable11">Điện Máy Mùa Đông</string>
+    <string name="lable12">Liên Hệ</string>
+    <string name="lable13">Trần Hữu Thuận_2100004815</string>
+    <string name="lable14">Trần Nhựt Tân_2100005279</string>
+    <string name="lable15">Tài Khoản</string>
+
+    <string-array name="mang">
+        <item>
+Tiết kiệm năng lượng đến 70%, vận hành êm ái hơn nhờ công nghệ Dual Inverter
+Máy lạnh LG sử dụng máy nén Dual Inverter có khả năng tiết kiệm điện năng tiêu thụ đến 70% nhờ dải tần số hoạt động mở rộng hơn.
+Ngoài ra, với động cơ Dual Inverter thì trong quá trình vận hành, máy lạnh cũng hoạt động khá êm ái, không gây những tiếng ồn khó chịu ảnh hưởng chất lượng cuộc sống.
+        </item>
+        <item>
+Máy lạnh Aqua Inverter 1 HP AQA-RV9QA có thể hút ẩm thông minh, giúp căn phòng luôn khô ráo và mang lại sự thoải mái cho người dùng vào những ngày trời ẩm ướt. Không những thế, máy lạnh còn có thể tự động chẩn đoán lỗi, hỗ trợ người dùng khắc phục lỗi nhanh chóng khi gặp phải.
+        </item>
+        <item>
+Máy lạnh Panasonic Inverter 1 HP CU/CS-XU9XKH-8 thiết kế màu trắng với phần vỏ làm bằng nhựa phủ một lớp nhám. Trên máy không có màn hình hiển thị nhiệt độ.
+Dàn nóng với ống dẫn gas bằng đồng, lá tản nhiệt bằng nhôm có độ bền cao. Với môi chất lạnh R32 mang lại công suất làm mát cao và thân thiện với môi trường.
+
+        </item>
+        <item>
+Máy lạnh Daikin Inverter 1 HP ATKF25XVMV là dòng máy lạnh sở hữu nhiều tính năng hiện đại với công nghệ lọc khí Streamer và Phin lọc Enzyme Blue tích hợp PM2.5 giúp tinh lọc không khí và loại bỏ các vi rút, vi khuẩn, mùi hôi và nấm mốc hiệu quả. Trang bị công nghệ Inverter giúp tiết kiệm điện năng hiệu quả. Dàn nóng được cải tiến nên máy vận hành êm ái đảm bảo giấc ngủ ngon mỗi tối.
+        </item>
+        <item>
+Bảo vệ sức khỏe toàn diện nhờ công nghệ nanoe™ X
+Với mong muốn bảo vệ gia đình khỏi các bệnh về đường hô hấp, máy lạnh Panasonic cho ra đời công nghệ nanoe™ X để ức chế các loại virus bám trên bề mặt, giúp loại bỏ virus hiệu quả và mang lại môi trường an toàn, lành mạnh.
+Bên cạnh đó, công nghệ nanoe™ X còn có khả năng khử mùi hiệu quả, loại bỏ các loại mùi thường gặp trong nhà như mùi thuốc lá, mùi thức ăn,... để đem lại bầu không khí sạch sẽ và trong lành suốt cả ngày.
+        </item>
+        <item>
+Máy lạnh Daikin Inverter 1 HP FTKY25WMVMV được trang bị công nghệ tiết kiệm điện Inverter, vận hành êm ái với độ ồn 18/38 dB. Phin lọc bụi kháng khuẩn, khử mùi Enzyme Blue, cùng công nghệ lọc khí Streamer độc quyền loại bỏ vi khuẩn, nấm mốc gây hại.
+        </item>
+    </string-array>
+</resources>
